@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS 
+        "factory_main.c"
+    INCLUDE_DIRS 
+        "."
+    REQUIRES 
+        esp_wifi 
+        esp_event 
+        esp_http_client 
+        app_update 
+        bootloader_support 
+        spi_flash 
+        cjson 
+        led_strip
+		nvs_flash
+)

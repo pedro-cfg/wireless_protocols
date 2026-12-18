@@ -1,0 +1,27 @@
+{
+  "version": "2.0.2",
+  "timestamp": "2026-12-15T15:25:12.684951",
+  "binaries": {
+    "sink_bin": {
+      "file": "sink.bin",
+      "size_bytes": 1241632,
+      "size_kib": "1212.5 KiB",
+      "sha256": "f78b3ebbf33a182f86a0f0002026278c48b21a9e324fda7cbe7bef0e600c48a9"
+    },
+    "sensor_bin": {
+      "file": "sensor.bin",
+      "size_bytes": 1222384,
+      "size_kib": "1193.7 KiB",
+      "sha256": "2caee98eed6f24d96a56d1c0a37dcad1d023826eee0c5506ef70d63a3b31657d"
+    },
+    "repeater_bin": {
+      "file": "repeater.bin",
+      "size_bytes": 1180000,
+      "size_kib": "1152.3 KiB",
+      "sha256": "ba026926732cf3a7f3690d24534ffd530dc468a1d023a7dd9ca4fb0fd1e04c68"
+    }
+  },
+  "sink_bin": "/sink.bin",
+  "sensor_bin": "/sensor.bin",
+  "repeater_bin": "/repeater.bin"
+}
