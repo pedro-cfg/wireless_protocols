@@ -8,6 +8,7 @@ This repository provides the firmware, OTA deployment utilities, Poisson traffic
 - **BLE Mesh** — managed-flooding mesh (ESP-BLE-MESH over advertising bearer, 4 relays)
 
 > **Associated Paper:** P. C. da F. Guimarães, E. N. dos Santos, A. E. Lazzaretti, and M. E. P. Monteiro, *"Evaluating Wireless Communication Protocols in High-Density Transmission Environments,"* submitted to *IEEE Access*.
+ 
 > **Experimental Dataset:** [Google Drive Folder](https://drive.google.com/drive/folders/15q9sgqllVKWxNVi4fJKOS6JObc5msfn_?usp=drive_link)
 ---
 
